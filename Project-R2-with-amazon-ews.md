@@ -16,11 +16,35 @@ SECTION 2) Demonstration of Application working
 ![](https://github.com/subhangi16/PhotoSite/blob/master/r2/4.PNG)
 
 ![](https://github.com/subhangi16/PhotoSite/blob/master/r2/5.PNG)
+
+![](https://github.com/subhangi16/PhotoSite/blob/master/r2/6.PNG)
+
+![](https://github.com/subhangi16/PhotoSite/blob/master/r2/7.PNG)
+
+![](https://github.com/subhangi16/PhotoSite/blob/master/r2/8.PNG)
+
+![](https://github.com/subhangi16/PhotoSite/blob/master/r2/9.PNG)
+
+![](https://github.com/subhangi16/PhotoSite/blob/master/r2/10.PNG)
+
+![](https://github.com/subhangi16/PhotoSite/blob/master/r2/11.PNG)
+
+![](https://github.com/subhangi16/PhotoSite/blob/master/r2/12.PNG)
+
+![](https://github.com/subhangi16/PhotoSite/blob/master/r2/13.PNG)
+
+![](https://github.com/subhangi16/PhotoSite/blob/master/r2/14.PNG)
+
+![](https://github.com/subhangi16/PhotoSite/blob/master/r2/15.PNG)
+
 SECTION 3) Discussion of anything NOT working
+      
       The application is fully working
-SECTION 4) YouTube URL
-SECTION 5) Special ISSUE 1
+
+SECTION 4) YouTube URL  
+
+SECTION 5) Special ISSUE 1 :
       when you shut down your data is lost hence we create image so that the data is retained for that instance. 
-SECTION 6) Special ISSUE 2
-      The solution to IP address changing is creating Elastic IPs. In EC2 we can create elastic IPs and allocate them to one instance. This way we can have the same IP even if the Instance stops or reboots.
+
+SECTION 6) Special ISSUE 2 : The solution to IP address changing is creating Elastic IPs. In EC2 we can create elastic IPs and allocate them to one instance. This way we can have the same IP even if the Instance stops or reboots.
  
