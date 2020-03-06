@@ -45,6 +45,12 @@ SECTION 4) YouTube URL
 
 SECTION 5) Special ISSUE 1 :
       when you shut down your data is lost hence we create image so that the data is retained for that instance. 
+![](https://github.com/subhangi16/PhotoSite/blob/master/r2/case1-1.PNG)
 
 SECTION 6) Special ISSUE 2 : The solution to IP address changing is creating Elastic IPs. In EC2 we can create elastic IPs and allocate them to one instance. This way we can have the same IP even if the Instance stops or reboots.
  
+![](https://github.com/subhangi16/PhotoSite/blob/master/r2/case2-1.PNG)
+
+![](https://github.com/subhangi16/PhotoSite/blob/master/r2/case2-2.PNG)
+
+![](https://github.com/subhangi16/PhotoSite/blob/master/r2/case2-3.PNG)
